@@ -1,10 +1,6 @@
 <div align="center">
 
-<br />
-
-✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✧ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦
-
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=80&duration=2400&pause=1500&color=E4572E&center=true&vCenter=true&width=600&height=130&lines=maitri" alt="maitri" />
+<img src="./name.svg" alt="maitri" width="100%" />
 
 *interdisciplinary engineer, new york*
 
@@ -19,17 +15,15 @@
 
 <br />
 
-### ˚ ✧ &nbsp; exploring &nbsp; ✧ ˚
+˚ ✧ &nbsp; **exploring** &nbsp; ✧ ˚
 
-*the intersections of*
+the intersections of visual ◦ spatial ◦ physical ◦ social computing
 
-**visual** &nbsp;◦&nbsp; **spatial** &nbsp;◦&nbsp; **physical** &nbsp;◦&nbsp; **social** computing
-
-*emerging technologies, creativity, and human interaction*
+<sub>emerging technologies, creativity, and human interaction</sub>
 
 <br />
 
-### ˚ ✧ &nbsp; say hi &nbsp; ✧ ˚
+˚ ✧ &nbsp; **say hi** &nbsp; ✧ ˚
 
 [email](mailto:mm3635@cornell.edu) &nbsp;✦&nbsp; [linkedin](https://www.linkedin.com/in/maitri-mudumbi-a7a45531b/) &nbsp;✦&nbsp; [instagram](https://www.instagram.com/maitri.lol/) &nbsp;✦&nbsp; [topmate](https://topmate.io/maitri_m)
 
@@ -38,7 +32,5 @@
 <br />
 
 <sub>🇺🇸 U.S. Citizen | No visa sponsorship required</sub>
-
-✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✧ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦
 
 </div>
