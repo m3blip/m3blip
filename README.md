@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./name.svg" alt="maitri" width="100%" />
+<img src="./name.svg" alt="maitri" width="350" />
 
 # interdisciplinary engineer, new york
 
