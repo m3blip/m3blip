@@ -4,7 +4,7 @@
 
 ✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✧ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦
 
-# m a i t r i
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=80&duration=2400&pause=1500&color=E4572E&center=true&vCenter=true&width=600&height=130&lines=maitri" alt="maitri" />
 
 *interdisciplinary engineer, new york*
 
