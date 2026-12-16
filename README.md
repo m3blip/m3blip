@@ -1,23 +1,26 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=13D3CB&size=22&vCenter=true&multiline=true&width=397&height=49&lines=Hey+there+%F0%9F%91%8B!+I'm+Maitri)](https://git.io/typing-svg)
-<h3 align="center">I am in grad school at Cornell Tech(Cornell University) studying Connective Media (Applied Information Science & Information Systems)</h3>
-
-- 📫 **mm3635@cornell.edu**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/vinayaksig" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="vinayaksig" height="30" width="40" /></a>
-<a href="https://twitter.com/vinayaksig" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="vianyaksig" height="30" width="40" /></a>
-<a href="https://instagram.com/vinayaksig" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="vinayaksig" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/vinayakslc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="vinayakslc" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=vinayak-thakur&show_icons=true&locale=en" alt="vinayak-thakur" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vinayak-thakur&" alt="vinayak-thakur" /></p>
-
-<p align="left">
-  <img src="https://leetcard.jacoblin.cool/vinayakslc?theme=dark&font=Cambay&ext=heatmap" />
-</p>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Maitri Mudumbi, creative technologist">
+<style>
+.k{transform-box:fill-box;transform-origin:bottom;animation:p 4s ease-in-out infinite alternate}
+@keyframes p{from{transform:scaleY(.55)}to{transform:scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.k{animation:none}}
+</style>
+<defs><clipPath id="c"><rect width="1200" height="300" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="300" fill="#FBF4E6"/>
+<rect class="k" style="animation-delay:-0.00s;animation-duration:4.0s" x="700" y="180" width="25" height="140" rx="12" fill="#E4572E"/>
+<rect class="k" style="animation-delay:-0.73s;animation-duration:4.7s" x="733" y="110" width="25" height="210" rx="12" fill="#F2A541"/>
+<rect class="k" style="animation-delay:-1.46s;animation-duration:5.4s" x="766" y="150" width="25" height="170" rx="12" fill="#F3D34A"/>
+<rect class="k" style="animation-delay:-2.19s;animation-duration:6.1s" x="799" y="70" width="25" height="250" rx="12" fill="#7FB069"/>
+<rect class="k" style="animation-delay:-2.92s;animation-duration:4.0s" x="832" y="125" width="25" height="195" rx="12" fill="#2A9D8F"/>
+<rect class="k" style="animation-delay:-3.65s;animation-duration:4.7s" x="865" y="50" width="25" height="270" rx="12" fill="#3A7CA5"/>
+<rect class="k" style="animation-delay:-4.38s;animation-duration:5.4s" x="898" y="160" width="25" height="160" rx="12" fill="#2F4B7C"/>
+<rect class="k" style="animation-delay:-0.11s;animation-duration:6.1s" x="931" y="95" width="25" height="225" rx="12" fill="#D1495B"/>
+<rect class="k" style="animation-delay:-0.84s;animation-duration:4.0s" x="964" y="135" width="25" height="185" rx="12" fill="#EE8E9A"/>
+<rect class="k" style="animation-delay:-1.57s;animation-duration:4.7s" x="997" y="65" width="25" height="255" rx="12" fill="#E4572E"/>
+<rect class="k" style="animation-delay:-2.30s;animation-duration:5.4s" x="1030" y="170" width="25" height="150" rx="12" fill="#F2A541"/>
+<rect class="k" style="animation-delay:-3.03s;animation-duration:6.1s" x="1063" y="115" width="25" height="205" rx="12" fill="#F3D34A"/>
+<rect class="k" style="animation-delay:-3.76s;animation-duration:4.0s" x="1096" y="85" width="25" height="235" rx="12" fill="#7FB069"/>
+<rect class="k" style="animation-delay:-4.49s;animation-duration:4.7s" x="1129" y="145" width="25" height="175" rx="12" fill="#2A9D8F"/>
+</g>
+<text x="64" y="148" font-family="Georgia,'Times New Roman',serif" font-size="68" fill="#1F2A37">Maitri Mudumbi</text>
+<text x="67" y="198" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="27" fill="#4A5563">Creative technologist</text>
+</svg>
