@@ -1,17 +1,44 @@
-# Hi, I'm Maitri
+<div align="center">
 
-**Interdisciplinary engineer** based in New York.
+<br />
 
-👩‍🎓 Graduate student at **Cornell University** studying Connective Media. The program brings together computer science and engineering while drawing on sociology, psychology and business, with a concentration in Entrepreneurship and Design.
+✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✧ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦
 
-Exploring the intersections of visual, spatial, physical and social computing, emerging technologies, creativity, and human interaction.
+# m a i t r i
 
-🇺🇸 U.S. Citizen | No visa sponsorship required
+*interdisciplinary engineer, new york*
 
-Feel free to reach out to me!
+🟠 🟡 🟢 🔵 🟣 🔵 🟢 🟡 🟠
 
-📩 [mm3635@cornell.edu](mailto:mm3635@cornell.edu)  
-💼 [LinkedIn](https://www.linkedin.com/in/maitri-mudumbi-a7a45531b/)  
-📸 [Instagram](https://www.instagram.com/maitri.lol/)  
-📅 [Topmate](https://topmate.io/maitri_m)  
-🌐 Portfolio:
+<br />
+
+👩‍🎓 Graduate student at **Cornell University** studying **Connective Media**
+
+<sub>computer science & engineering &nbsp;✕&nbsp; sociology &nbsp;✕&nbsp; psychology &nbsp;✕&nbsp; business</sub><br />
+<sub>with a concentration in Entrepreneurship and Design</sub>
+
+<br />
+
+### ˚ ✧ &nbsp; exploring &nbsp; ✧ ˚
+
+*the intersections of*
+
+**visual** &nbsp;◦&nbsp; **spatial** &nbsp;◦&nbsp; **physical** &nbsp;◦&nbsp; **social** computing
+
+*emerging technologies, creativity, and human interaction*
+
+<br />
+
+### ˚ ✧ &nbsp; say hi &nbsp; ✧ ˚
+
+[email](mailto:mm3635@cornell.edu) &nbsp;✦&nbsp; [linkedin](https://www.linkedin.com/in/maitri-mudumbi-a7a45531b/) &nbsp;✦&nbsp; [instagram](https://www.instagram.com/maitri.lol/) &nbsp;✦&nbsp; [topmate](https://topmate.io/maitri_m)
+
+<sub>🌐 portfolio: coming soon</sub>
+
+<br />
+
+<sub>🇺🇸 U.S. Citizen | No visa sponsorship required</sub>
+
+✦ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✧ &nbsp; · &nbsp; ˚ &nbsp; · &nbsp; ✦
+
+</div>
